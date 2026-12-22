@@ -11,7 +11,7 @@ threaded to the notes they argue with, and the visitor's model sits at the
 hub — orange means exactly one thing: the AI touched this. The ruled wall
 from v2 survives as the second view (`V` toggles SKY/WALL).
 
-![Field Notes — the constellation mid-sample-trace: matched notes ignited around the YOUR MODEL hub, cited answer streaming](docs/screenshot.png)
+**Live:** https://field-notes-shaharyarnasirs-projects.vercel.app — try the labelled sample trace (`?trace=sample`) to watch the constellation perform a retrieval before connecting an account.
 
 ## What happens when you ask
 
